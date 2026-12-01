@@ -1,8 +1,8 @@
 class Antiq < Formula
   desc "Your idle folders, kept like antiques"
   homepage "https://antiq.westhoffswelt.de"
-  url "https://github.com/jakobwesthoff/antiq/archive/refs/tags/v1.10.0.tar.gz"
-  sha256 "7ab185c76e4b330fb1d44d2289f29df25b5551875b971432a8007cae047683e0"
+  url "https://github.com/jakobwesthoff/antiq/archive/refs/tags/v1.10.1.tar.gz"
+  sha256 "44e25855cfe284ee099d53e33e46e9cc22a67c4cef25da83fa1d4f08e088adbc"
   license "MPL-2.0"
   head "https://github.com/jakobwesthoff/antiq.git", branch: "main"
 
