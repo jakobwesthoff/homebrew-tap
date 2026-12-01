@@ -7,9 +7,9 @@ class Antiq < Formula
   head "https://github.com/jakobwesthoff/antiq.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/jakobwesthoff/homebrew-tap/releases/download/antiq-1.9.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a7d786393155e4d937b6e78bb0a8bf51cd97fc183a0d1feb303fca5e1f80f2bd"
-    sha256 cellar: :any,                 x86_64_linux: "86734f72a88faac968b3d85986e1f7400a259360ce1b9c117456f0ee1e6e74b7"
+    root_url "https://github.com/jakobwesthoff/homebrew-tap/releases/download/antiq-1.10.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3c5e2470a7bb8278c9d03018eb6cd5cc949096a4490f4a810553220ac034127a"
+    sha256 cellar: :any,                 x86_64_linux: "d18763546755ffa1d77253b7f9beed07a962c0d0853f16e7ce287bd4a66cb13b"
   end
 
   depends_on "rust" => :build
