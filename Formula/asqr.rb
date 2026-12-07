@@ -1,8 +1,8 @@
 class Asqr < Formula
   desc "Answer questions an AI agent or a script prepared for you in the terminal"
   homepage "https://github.com/jakobwesthoff/asqr"
-  url "https://github.com/jakobwesthoff/asqr/archive/refs/tags/v0.19.0.tar.gz"
-  sha256 "96f05f43da38f75ffdf9e354a1d4565b2247c00e56261242aff3296ecf1facf5"
+  url "https://github.com/jakobwesthoff/asqr/archive/refs/tags/v0.20.0.tar.gz"
+  sha256 "0c5139a64f7cda562f26fa3cb7307fff4ccbc99dcabf4fb30992e33c97c36489"
   license "MPL-2.0"
   head "https://github.com/jakobwesthoff/asqr.git", branch: "main"
 
