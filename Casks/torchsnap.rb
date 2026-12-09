@@ -16,7 +16,7 @@ cask "torchsnap" do
   # replaces it with `--greedy`.
   auto_updates true
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: ">= :monterey"
 
   app "Torchsnap.app"
 
@@ -29,7 +29,9 @@ cask "torchsnap" do
     "~/Library/Application Support/app.torchsnap",
     "~/Library/Caches/app.torchsnap",
     "~/Library/LaunchAgents/Torchsnap.plist",
+    "~/Library/Logs/Torchsnap",
     "~/Library/Preferences/app.torchsnap.plist",
+    # Left behind by Torchsnap 0.16 and older, which drew in a web view.
     "~/Library/WebKit/app.torchsnap",
   ]
 end
