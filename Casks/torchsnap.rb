@@ -1,6 +1,6 @@
 cask "torchsnap" do
-  version "0.17.0"
-  sha256 "69186b481389b1cdc44967e1dbfd1603065d25039f66d525ff2b4bdf037808b9"
+  version "0.18.0"
+  sha256 "5cd3f87cea915ab3c4e996289f5bf08c0e7072c536eb55263af4844473d7012d"
 
   url "https://github.com/jakobwesthoff/torchsnap/releases/download/v#{version}/Torchsnap.dmg"
   name "Torchsnap"
