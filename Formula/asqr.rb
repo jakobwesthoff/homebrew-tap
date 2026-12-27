@@ -7,9 +7,9 @@ class Asqr < Formula
   head "https://github.com/jakobwesthoff/asqr.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/jakobwesthoff/homebrew-tap/releases/download/asqr-0.21.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "20b571f897a4486292c6a844e18b8fb2170839b998d05320f7a400e4c728abeb"
-    sha256 cellar: :any,                 x86_64_linux: "d5d02bb757afa6dbbead010efd0aa7a63040f53263b7ed677df89e0f23e21304"
+    root_url "https://github.com/jakobwesthoff/homebrew-tap/releases/download/asqr-0.21.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "14eb83a1be3b5e919d52466a4993daa55ab9e27c04bdc69ae5df6e14571c2b56"
+    sha256 cellar: :any,                 x86_64_linux: "459cc3e04d6dbd9555f52d7ddfdf9811174741bc51eb358308ed8105b98acc19"
   end
 
   depends_on "rust" => :build
